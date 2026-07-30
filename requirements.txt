@@ -1,0 +1,21 @@
+# TCM-MFTMN validated runtime environment
+# Recommended Python version: 3.10
+
+# Core numerical and tabular processing
+numpy==1.26.4
+pandas==2.1.4
+
+# MDF and plotting
+matplotlib==3.8.2
+scipy==1.11.4
+shapely==2.0.3
+
+# Targeted molecular networking
+matchms==0.24.4
+scikit-learn==1.3.2
+
+# GUI workstation
+customtkinter==5.2.2
+
+# Excel output
+openpyxl==3.1.2
